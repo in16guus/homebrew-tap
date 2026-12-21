@@ -1,6 +1,6 @@
 cask "visiondesk" do
-  version "4.0.0"
-  sha256 "c930d5bc2b2a9c9841b0a63441e6a7be11f57678c5521d394b8039a7f710fc18"
+  version "4.0.1"
+  sha256 "f4242ea50876ee26fb2395da4fcee743ab20c58e1e69ab55e5cee010202dec94"
 
   url "https://github.com/in16guus/visiondesk-releases/releases/download/v#{version}/VisionDesk-#{version}.dmg",
       verified: "github.com/in16guus/visiondesk-releases/"
